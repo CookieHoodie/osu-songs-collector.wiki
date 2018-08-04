@@ -1,0 +1,1 @@
+[Background image](https://www.pixiv.net/member_illust.php?mode=medium&illust_id=54238596) used in this program is taken from [Anmi](https://www.pixiv.net/member.php?id=212801) from Pixiv.
