@@ -9,7 +9,7 @@ In the first launch, you'll be prompted to select osu! shortcut on your desktop.
 
 
 # Subsequent launches
-In the subsequent launches, the main interface will directly be shown if no change in songs are detected. Otherwise, an update will be performed before the main interface is shown. See [here](https://github.com/CookieHoodie/osu-songs-collector/wiki/User-Manual/_edit#how-new-or-deleted-songs-are-detected) to know what is and is not detected.
+In the subsequent launches, the main interface will directly be shown if no change in songs are detected. Otherwise, an update will be performed before the main interface is shown. See [here](https://github.com/CookieHoodie/osu-songs-collector/wiki/User-Manual#how-change-in-songs-are-detected-and-managed) to know what is and is not detected.
 
 
 # Main interface
