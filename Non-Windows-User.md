@@ -1,1 +1,3 @@
-Coming soon
+While publishing Mac and Linux installers is certainly possible, certain modifications have to be made to make it viable. Considering that osu! is not officially supported on Linux and Mac and the relatively small number of such users, the effort may not be worth the time.
+
+However if you really wish to use this program on these platforms, you can [comment here](https://github.com/CookieHoodie/osu-songs-collector/issues/1) and only if the response is good will the installers be created.
