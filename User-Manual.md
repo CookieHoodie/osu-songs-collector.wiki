@@ -1,3 +1,12 @@
+# **CAUTION
+**Please wait for at least 5 to 10 seconds before launching this program or performing 'check for new songs' action if osu! game is just closed. Failing to do so can corrupt related data. Similar thing can happen if you try to launch both osu! game and this program at the same time.**
+
+**Launching this program while you're playing should be fine, but it is not completely safe.**
+
+**Best practice: don't open this program while osu! is still on and vice versa.**
+
+***
+
 # Installation
 After [downloading](https://github.com/CookieHoodie/osu-songs-collector/releases) the installer, run it and follow the instructions to install the program.
 
@@ -40,6 +49,7 @@ The main interface is where your songs list is displayed. Below are some importa
 
 * ### Table 
     * place where songs are shown
+    * collected songs will have different background color in the table
 
 
 # Options dialog
